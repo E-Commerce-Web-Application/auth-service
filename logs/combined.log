@@ -1,0 +1,18 @@
+{"level":"info","message":"User is created successfully : ed7a617a-3767-4be1-838a-7c752151c812","service":"auth-service"}
+{"level":"info","message":"User is created successfully : 05212487-fd95-4b12-ac7e-02b696fc3da2","service":"auth-service"}
+{"level":"info","message":"User is created successfully : 01494b9d-1e72-4805-a5cd-4c44e4f5798b","service":"auth-service"}
+{"level":"info","message":"User is created successfully : 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"info","message":"Email verified successfully for user: abey2@gmail.com","service":"auth-service"}
+{"error":{},"level":"error","message":"Error occurred while logging in","service":"auth-service"}
+{"error":{},"level":"error","message":"Error occurred while logging in","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"warn","message":"Attempted refresh token reuse!","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
+{"level":"info","message":"User logged in successfully: 5a285881-2d71-492e-bfce-6135a7255c27","service":"auth-service"}
